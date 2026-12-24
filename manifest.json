@@ -1,0 +1,9 @@
+{
+  "id": "expand-unlinked-mentions",
+  "name": "Expand Unlinked Mentions",
+  "version": "1.0.0",
+  "minAppVersion": "1.13.0",
+  "description": "Expands \"Unlinked mentions\" below a note when the note is opened.",
+  "author": "local",
+  "isDesktopOnly": false
+}
