@@ -6,7 +6,7 @@ Collapsing the section by hand lasts until another note is opened in the same ta
 
 ## Requirements
 
-- Obsidian 1.13.0 or newer. Tested on the desktop with 1.16.2, not tested on mobile.
+- Obsidian 1.13.0 or newer. Tested on desktop (1.16.2) and Android.
 - *Settings → Backlinks → Backlinks in document* turned on.
 
 ## Install
